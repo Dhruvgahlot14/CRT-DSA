@@ -1,0 +1,11 @@
+#include <iostream>
+using namespace std;
+int main ()
+{
+    int arr[]={1,2,3};
+    int *p= arr;
+    p++;
+    cout<<p<<endl;
+    cout<<*p<<endl;
+    return 0;
+}
